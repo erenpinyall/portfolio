@@ -7,6 +7,22 @@ export const links = {
 
 export const projects = [
   {
+    id: 'trillion',
+    name: 'Trillion',
+    preview: '/previews/trillion.png',
+    previewAlt: {
+      en: 'Trillion title screen with a yellow minibus on a pixel art street at sunset.',
+      tr: 'Trillion giriş ekranında gün batımında piksel sokaktan geçen sarı dolmuş.',
+    },
+    live: 'https://trillion-topaz.vercel.app/',
+    stack: ['JavaScript', 'Three.js', 'Web Audio', 'Node.js', 'Vercel Blob'],
+    medium: { en: 'Daily word game in Turkish · Three.js', tr: 'Günlük kelime oyunu · Three.js' },
+    desc: {
+      en: 'Travel across Türkiye in five questions a day. A common answer gets you a bus. A rare find can summon a UFO.',
+      tr: 'Her gün beş soruyla Türkiye’yi gez. Yaygın bir cevapla otobüse bin, en nadir cevabı bulup UFO’yu yakala.',
+    },
+  },
+  {
     id: 'freshy',
     name: 'Freshy',
     plate: 'freshy',
@@ -275,7 +291,7 @@ export const copy = {
     works: {
       index: '01',
       title: 'Works',
-      note: 'Six live products on the wall; Portfolio and two repository pieces (interface studies) open with See more.',
+      note: 'Six games and apps are on display. Select See more for two more live projects and two code repositories.',
       more: 'See more',
       less: 'Show less',
       moreNote: 'Portfolio and two repositories',
@@ -350,7 +366,7 @@ export const copy = {
     works: {
       index: '01',
       title: 'İşler',
-      note: 'Duvarda altı canlı ürün; Portfolio ve iki depo işi (arayüz etüdü) "Daha fazla" ile açılır.',
+      note: 'İlk altı projeyi burada inceleyebilirsin. “Daha fazla” ile iki canlı proje ve iki kod deposu daha açılır.',
       more: 'Daha fazla',
       less: 'Daha az göster',
       moreNote: 'Portfolio ve iki depo',

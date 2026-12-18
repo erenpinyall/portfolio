@@ -4,7 +4,7 @@
 
 **Kişisel portfolyo ve CV sitesi; eşit kartlardan oluşan bir vitrin değil, küratörlü bir sergi duvarı.**
 
-Dokuz iş, yedi canlı demo, gerçek ürün ekran görüntüleri, EN/TR ve açık/kapalı galeri ışıkları.
+On iş, sekiz canlı demo, gerçek ürün ekran görüntüleri, EN/TR ve açık/kapalı galeri ışıkları.
 React 19 · Vite · Framer Motion · CSS custom properties · Vercel
 
 [![Live](https://img.shields.io/badge/LIVE-erenpinyal.com-191714?style=for-the-badge)](https://erenpinyal.com)
@@ -25,8 +25,8 @@ Portfolyo bir sergi kataloğu gibi okunur: işler eşit ölçekte asılır, her 
 - **Üst alan:** proje görseli yerine ziyaretçi kartı; uygunluk, İstanbul/UTC+3, odak, stack ve iki staj.
 - **Sergi duvarı:** üç sütunlu eşit kart ızgarası; masaüstünde üç, tablette iki, mobilde tek sütun.
 - **Duvar etiketleri:** durum (canlı/depo), teknoloji, kısa açıklama, canlı demo ve repo bağlantısı.
-- **Gerçek görseller:** yedi canlı iş, ürünlerin ekran görüntüleriyle; iki depo işi elle çizilmiş arayüz etüdüyle gösterilir.
-- **Daha fazla:** ilk altı canlı iş açık başlar; Portfolio ve iki depo işi tek düğmeyle açılıp kapanır, böylece sayfa dokuz işin tamamıyla uzamaz.
+- **Gerçek görseller:** sekiz canlı iş, ürünlerin ekran görüntüleriyle; iki depo işi elle çizilmiş arayüz etüdüyle gösterilir.
+- **Daha fazla** düğmesi ilk altı projeye ek olarak Reno Bayi, Portfolio ve iki kod deposunu gösterir.
 - **Yetenek panosu:** beş kategori, 64px marka renkli plakalar ve büyük ikonlar; sade listeye göre çok daha görünür.
 - **Spotlight:** bir çerçeveye gelince diğerleri 0.52 opaklığa iner; imleç yoksa duvar bütün kalır.
 - **Işıklar:** krem galeri (`#F4F1EA`) ile gece modu (`#12100E`) arasında gerçek bir renk inversiyonu; tercih `localStorage`'da kalır.
@@ -37,15 +37,16 @@ Portfolyo bir sergi kataloğu gibi okunur: işler eşit ölçekte asılır, her 
 
 | # | İş | Ne | Canlı | Kod |
 |---|----|----|:-----:|:---:|
-| 01 | **Freshy** | 66 ürünlü market ve teslimat demosu | [Aç](https://freshy-five.vercel.app) | [Repo](https://github.com/erenpinyall/freshy) |
-| 02 | **GitStats** | Kural tabanlı GitHub profil analizi | [Aç](https://yzname.vercel.app) | [Repo](https://github.com/erenpinyall/gitstats) |
-| 03 | **Nabız** | Ekip ve görev yönetim sistemi | [Demo](https://nabiz-demo.vercel.app/demo) | [Repo](https://github.com/erenpinyall/proje-yonetim-sistemi) |
-| 04 | **Seçmece — Takım Savaşı** | Kart açık artırmasına dayalı iki takımlı oyun | [Aç](https://secmece-bid-savasi.vercel.app) | [Repo](https://github.com/erenpinyall/secmece-bid-savasi) |
-| 05 | **Mecrenas** | League of Legends koçu için kişisel site | [Aç](https://mecrenas.vercel.app) | [Repo](https://github.com/erenpinyall/mecrenas) |
-| 06 | **Reno Bayi** | Araç satış ve filo yönetim paneli | [Aç](https://reno-bayi.vercel.app) | — |
-| 07 | **Portfolio** | Bu site: iki dilli sergi kataloğu ve CV | [Aç](https://erenpinyal.com) | [Repo](https://github.com/erenpinyall/portfolio) |
-| 08 | **rag-pdf** | PDF üzerinden soru-cevap için RAG deneyi | — | [Repo](https://github.com/erenpinyall/rag-pdf) |
-| 09 | **Finance Tracker** | 33 testli kişisel finans takibi | — | [Repo](https://github.com/erenpinyall/finance-tracker) |
+| 01 | **Trillion** | Beş soruluk günlük piksel yolculuğu | [Oyna](https://trillion-topaz.vercel.app/) | — |
+| 02 | **Freshy** | 66 ürünlü market ve teslimat demosu | [Aç](https://freshy-five.vercel.app) | [Repo](https://github.com/erenpinyall/freshy) |
+| 03 | **GitStats** | Kural tabanlı GitHub profil analizi | [Aç](https://yzname.vercel.app) | [Repo](https://github.com/erenpinyall/gitstats) |
+| 04 | **Nabız** | Ekip ve görev yönetim sistemi | [Demo](https://nabiz-demo.vercel.app/demo) | [Repo](https://github.com/erenpinyall/proje-yonetim-sistemi) |
+| 05 | **Seçmece — Takım Savaşı** | Kart açık artırmasına dayalı iki takımlı oyun | [Aç](https://secmece-bid-savasi.vercel.app) | [Repo](https://github.com/erenpinyall/secmece-bid-savasi) |
+| 06 | **Mecrenas** | League of Legends koçu için kişisel site | [Aç](https://mecrenas.vercel.app) | [Repo](https://github.com/erenpinyall/mecrenas) |
+| 07 | **Reno Bayi** | Araç satış ve filo yönetim paneli | [Aç](https://reno-bayi.vercel.app) | — |
+| 08 | **Portfolio** | Bu site: iki dilli sergi kataloğu ve CV | [Aç](https://erenpinyal.com) | [Repo](https://github.com/erenpinyall/portfolio) |
+| 09 | **rag-pdf** | PDF üzerinden soru-cevap için RAG deneyi | — | [Repo](https://github.com/erenpinyall/rag-pdf) |
+| 10 | **Finance Tracker** | 33 testli kişisel finans takibi | — | [Repo](https://github.com/erenpinyall/finance-tracker) |
 
 > Reno Bayi'nin deposu özel olduğu için kod bağlantısı yok. Demo ürünlerde örnek veriler kullanılır; gerçek ödeme veya üretim verisi işlenmez.
 
@@ -90,7 +91,7 @@ src/
 public/
   cv.pdf                  güncel CV (ErenPinyalCV.pdf)
   og.png                  canlı sayfadan alınan 1200×630 link önizlemesi
-  previews/               yedi canlı işin ürün ekran görüntüleri
+  previews/               sekiz canlı işin ürün ekran görüntüleri
 DESIGN.md                 token'lar, tipografi, bileşenler, kararlar
 PRODUCT.md                ürün bağlamı ve kısıtlar
 ```
