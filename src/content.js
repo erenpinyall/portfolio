@@ -186,7 +186,7 @@ export const skillGroups = [
   {
     key: 'frontend',
     label: { en: 'Frontend', tr: 'Frontend' },
-    items: ['React', 'Next.js', 'Tailwind CSS', 'Responsive'],
+    items: ['React', 'Next.js', 'Three.js', 'Tailwind CSS', 'Responsive'],
   },
   {
     key: 'backend',

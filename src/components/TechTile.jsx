@@ -17,6 +17,7 @@ import {
   SiDocker,
   SiGit,
   SiNextdotjs,
+  SiThreedotjs,
   SiRedis,
   SiC,
   SiApachemaven,
@@ -47,6 +48,7 @@ const brandColors = {
   'Tailwind CSS': '#06B6D4',
   Python: '#3776AB',
   'Next.js': '#000000',
+  'Three.js': '#000000',
   SQL: '#4B6478',
   'SQL Server': '#CC2927',
   'Microsoft SQL Server': '#CC2927',
@@ -94,6 +96,7 @@ const icons = {
   'JWT Auth': SiJsonwebtokens,
   Vite: SiVite,
   'Next.js': SiNextdotjs,
+  'Three.js': SiThreedotjs,
 };
 
 const monograms = {
