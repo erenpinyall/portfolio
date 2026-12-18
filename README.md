@@ -37,7 +37,7 @@ Portfolyo bir sergi kataloğu gibi okunur: işler eşit ölçekte asılır, her 
 
 | # | İş | Ne | Canlı | Kod |
 |---|----|----|:-----:|:---:|
-| 01 | **Trillion** | Beş soruluk günlük piksel yolculuğu | [Oyna](https://trillion-topaz.vercel.app/) | — |
+| 01 | **Trillion** | Beş soruluk günlük piksel yolculuğu | [Oyna](https://trillion-topaz.vercel.app/) | [Repo](https://github.com/erenpinyall/trillion-showcase) |
 | 02 | **Freshy** | 66 ürünlü market ve teslimat demosu | [Aç](https://freshy-five.vercel.app) | [Repo](https://github.com/erenpinyall/freshy) |
 | 03 | **GitStats** | Kural tabanlı GitHub profil analizi | [Aç](https://yzname.vercel.app) | [Repo](https://github.com/erenpinyall/gitstats) |
 | 04 | **Nabız** | Ekip ve görev yönetim sistemi | [Demo](https://nabiz-demo.vercel.app/demo) | [Repo](https://github.com/erenpinyall/proje-yonetim-sistemi) |

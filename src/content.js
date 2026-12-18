@@ -15,6 +15,7 @@ export const projects = [
       tr: 'Trillion giriş ekranında gün batımında piksel sokaktan geçen sarı dolmuş.',
     },
     live: 'https://trillion-topaz.vercel.app/',
+    repo: 'https://github.com/erenpinyall/trillion-showcase',
     stack: ['JavaScript', 'Three.js', 'Web Audio', 'Node.js', 'Vercel Blob'],
     medium: { en: 'Daily word game in Turkish · Three.js', tr: 'Günlük kelime oyunu · Three.js' },
     desc: {
